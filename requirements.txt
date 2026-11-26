@@ -1,0 +1,7 @@
+# The tool itself uses only the Python standard library.
+# pytest and its resolved dependencies are pinned for repeatable test runs.
+pytest==9.2.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0

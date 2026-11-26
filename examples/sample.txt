@@ -1,0 +1,1 @@
+Python makes text work easier. Text tools count words; Python can count them.
